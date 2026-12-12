@@ -1,0 +1,9 @@
+{
+  "instrument": {
+    "fields": ["id", "name", "serial_number", "installation_place"]
+  },
+  "verification": {
+    "fields": ["id", "instrument_id", "performed_at", "next_due_at"]
+  },
+  "relationship": "instrument 1:N verification"
+}

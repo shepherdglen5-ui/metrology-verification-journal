@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instrument>
+  <name>Манометр технический</name>
+  <serialNumber>001-2026</serialNumber>
+  <installationPlace>Участок № 1</installationPlace>
+  <verification>
+    <performedAt>2026-12-01</performedAt>
+    <nextDueAt>2027-12-01</nextDueAt>
+  </verification>
+</instrument>
